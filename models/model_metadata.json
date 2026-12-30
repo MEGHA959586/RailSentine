@@ -1,0 +1,45 @@
+{
+  "model_name": "YOLO26n Classification",
+  "architecture": "ClassificationModel",
+  "base_weights": "yolo26n-cls.pt",
+  "model_path": "models/best.pt",
+  "ultralytics_version": "8.4.265",
+  "torch_version": "2.14.1+cpu",
+  "python_version": "3.10.10",
+  "device_info": "CPU (Intel64 Family 6 Model 142 Stepping 9, GenuineIntel, 2 torch threads)",
+  "trained_at": "2026-12-29T20:56:29",
+  "training_duration_sec": 408.98,
+  "epochs": 10,
+  "epochs_completed": 10,
+  "img_size": 224,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "class_names": [
+    "Cracks",
+    "Flakings",
+    "Grooves",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "class_index_mapping": {
+    "0": "Cracks",
+    "1": "Flakings",
+    "2": "Grooves",
+    "3": "Joints",
+    "4": "Shellings",
+    "5": "Spallings",
+    "6": "Squats"
+  },
+  "model_internal_names": {
+    "0": "Cracks",
+    "1": "Flakings",
+    "2": "Grooves",
+    "3": "Joints",
+    "4": "Shellings",
+    "5": "Spallings",
+    "6": "Squats"
+  },
+  "preliminary_notice": true
+}

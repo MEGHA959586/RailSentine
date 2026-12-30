@@ -1,0 +1,44 @@
+{
+  "project_name": "RailwayInspectionAI",
+  "dataset_dir": "datasets/Railway Track Surface Faults Dataset",
+  "processed_data_dir": "processed_data",
+  "models_dir": "models",
+  "outputs_dir": "outputs",
+  "documentation_dir": "documentation",
+  "model_base_weights": "yolo26n-cls.pt",
+  "classes": {
+    "0": "Cracks",
+    "1": "Flakings",
+    "2": "Grooves",
+    "3": "Joints",
+    "4": "Shellings",
+    "5": "Spallings",
+    "6": "Squats"
+  },
+  "class_names": [
+    "Cracks",
+    "Flakings",
+    "Grooves",
+    "Joints",
+    "Shellings",
+    "Spallings",
+    "Squats"
+  ],
+  "thresholds": {
+    "uncertain_confidence": 0.55,
+    "high_confidence": 0.80,
+    "top2_margin_uncertain": 0.12
+  },
+  "priority_rules": {
+    "note": "Basic, transparent screening triage priority only. Not a railway engineering safety certification or operational risk assessment.",
+    "defect_severity_tier": {
+      "Cracks": "High",
+      "Squats": "High",
+      "Spallings": "Medium",
+      "Shellings": "Medium",
+      "Grooves": "Medium",
+      "Flakings": "Low",
+      "Joints": "Low"
+    }
+  }
+}
